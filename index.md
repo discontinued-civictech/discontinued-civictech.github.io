@@ -10,13 +10,20 @@ The design of civic tech is often confronted with impediments, barriers, and a l
 
 ### Was wird aus digitalen Prototypen der Zivilgesellschaft?
 
-We are pleased to announce that the **3rd Workshop of Discontinued Civic Tech** will take place in Berlin on **October 30, 2026**. The workshop is organized in cooperation with the [Civic Data Lab](https://civic-data.de/) and the [Weizenbaum Institute](https://www.weizenbaum-institut.de/), with support from the [Civic Tech Design Initiative (CTDI) at the University of Tokyo](https://dss.csis.u-tokyo.ac.jp/project_ctdi/) and Prof. Yuya Shibuya.
+What happens to a civic tech project when its funding ends? On **October 30, 2026**, researchers and practitioners met at the Weizenbaum Institute in Berlin to compare projects that ended with those that became lasting public services.
 
-Researchers and practitioners are invited to share experiences and lessons from civic tech projects that have ended, are approaching the end of their funding period, or have successfully continued over the longer term. The workshop results will contribute to a joint whitepaper for stakeholders in politics and public administration.
+The workshop and a follow-up discussion at the Civic Data Lab Barcamp led to a **white paper** with five proposals for sustaining civic tech projects. Thank you to everyone who shared a project or helped write the paper!
 
-<a href="{{ site.baseurl }}/2026" style="display:inline-block;background-color:#157878;color:#ffffff;padding:0.75rem 1rem;border-radius:0.3rem;text-decoration:none;font-weight:600;margin-right:0.5rem;margin-bottom:0.5rem;">Learn more about the 3rd Workshop</a>
+The workshop was organized in cooperation with the [Civic Data Lab](https://civic-data.de/) and the [Weizenbaum Institute](https://www.weizenbaum-institut.de/), with support from the [Civic Tech Design Initiative (CTDI) at the University of Tokyo](https://dss.csis.u-tokyo.ac.jp/project_ctdi/) and Prof. Yuya Shibuya.
 
-<a href="https://app.guestoo.de/public/event/1e7b3b80-842d-4b48-a365-d937a8f207ab?lang=de" target="_blank" rel="noopener noreferrer" style="display:inline-block;background-color:#9a1764;color:#ffffff;padding:0.75rem 1rem;border-radius:0.3rem;text-decoration:none;font-weight:600;margin-bottom:0.5rem;">Information and registration (in German)</a>
+<a href="{{ site.baseurl }}/2026" style="display:inline-block;background-color:#157878;color:#ffffff;padding:0.75rem 1rem;border-radius:0.3rem;text-decoration:none;font-weight:600;margin-right:0.5rem;margin-bottom:0.5rem;">Read the workshop report</a>
+
+<a href="https://civic-data.de/Whitepaper_Prototypen" target="_blank" rel="noopener noreferrer" style="display:inline-block;background-color:#9a1764;color:#ffffff;padding:0.75rem 1rem;border-radius:0.3rem;text-decoration:none;font-weight:600;margin-bottom:0.5rem;">Read the white paper (PDF, in German)</a>
+
+<figure style="max-width: 80%; margin: 2rem auto; text-align: center;">
+  <img src="{{ site.baseurl }}/assets/img/familyphoto2026.jpeg" alt="Participants in the third Discontinued Civic Tech workshop at the Weizenbaum Institute in Berlin" style="display: block; width: 100%; height: auto;">
+  <figcaption>Third Discontinued Civic Tech workshop, Berlin, October 30, 2026</figcaption>
+</figure>
 
 ## Past workshops
 
